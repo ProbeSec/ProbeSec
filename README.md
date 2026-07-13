@@ -6,7 +6,7 @@ Cybersecurity specialist in training, based in Galicia, Spain.
 - 🔍 Looking for my first role as a **SOC Analyst**
 - 📜 Currently preparing **CompTIA Security+** 
 - 🛠️ Hands-on practice: HackTheBox & TryHackMe — writeups in [HTB-Writeups](https://github.com/ProbeSec/HTB-Writeups)
-- 🐍 Built a web vulnerability scanner in Python
+- 🐍 Built a [web vulnerability scanner](https://github.com/ProbeSec/escanerVulnerabilidades) in Python
 - 🎯 Long-term goal: offensive security
 
 **Tools I work with:** Burp Suite · Metasploit · Wireshark · Wazuh · Volatility · Linux · Python
