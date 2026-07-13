@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Mauro 👋
 
-<!--
-**ProbeSec/ProbeSec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity specialist in training, based in Galicia, Spain.
 
-Here are some ideas to get you started:
+- 🎓 Higher Technician in Multi-platform App Development (DAM) + Cybersecurity Specialization (Spanish VET)
+- 🔍 Looking for my first role as a **SOC Analyst**
+- 📜 Currently preparing **CompTIA Security+** 
+- 🛠️ Hands-on practice: HackTheBox & TryHackMe — writeups in [HTB-Writeups](https://github.com/ProbeSec/HTB-Writeups)
+- 🐍 Built a web vulnerability scanner in Python
+- 🎯 Long-term goal: offensive security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools I work with:** Burp Suite · Metasploit · Wireshark · Wazuh · Volatility · Linux · Python
+
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/mauropurrinosvento/)
