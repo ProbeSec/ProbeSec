@@ -12,8 +12,6 @@ Aspiring **SOC Analyst** based in Galicia, Spain. Open to remote or hybrid roles
 - [JustHireMeAlready](https://github.com/ProbeSec/JustHireMeAlready): self-hosted job application tracker with FastAPI, SQLite, Docker and an MCP server
 - [HTB-Writeups](https://github.com/ProbeSec/HTB-Writeups): Hack The Box writeups
 
-I use Claude Code in some projects. Their READMEs explain what I built and what the agent did.
-
 ### 🎓 Education
 - Higher Technician in Multi-platform App Development (DAM) + Cybersecurity Specialization
 - Cambridge C1 Advanced (English)
