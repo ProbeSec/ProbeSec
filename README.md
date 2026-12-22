@@ -1,14 +1,26 @@
 # Hi, I'm Mauro 👋
 
-Cybersecurity specialist in training, based in Galicia, Spain.
+Aspiring **SOC Analyst** based in Galicia, Spain. Open to remote or hybrid roles.
 
-- 🎓 Higher Technician in Multi-platform App Development (DAM) + Cybersecurity Specialization (Spanish VET)
-- 🔍 Looking for my first role as a **SOC Analyst**
-- 📜 Currently preparing **CompTIA Security+** 
-- 🛠️ Hands-on practice: HackTheBox & TryHackMe — writeups in [HTB-Writeups](https://github.com/ProbeSec/HTB-Writeups)
-- 🐍 Built a [web vulnerability scanner](https://github.com/ProbeSec/escanerVulnerabilidades) in Python
-- 🎯 Long-term goal: offensive security
+### 🛡️ Homelab
+- **Wazuh** SIEM on a hardened Ubuntu VPS, with Windows (Sysmon) and Linux endpoints
+- **Cowrie** SSH honeypot exposed to the internet, isolated in Docker
+- Custom detection rules mapped to **MITRE ATT&CK**, triggered by real attacks
 
-**Tools I work with:** Burp Suite · Metasploit · Wireshark · Wazuh · Volatility · Linux · Python
+### 💻 Projects
+- [escanerVulnerabilidades](https://github.com/ProbeSec/escanerVulnerabilidades): web vulnerability scanner in Python (security headers, XSS, SQLi)
+- [JustHireMeAlready](https://github.com/ProbeSec/JustHireMeAlready): self-hosted job application tracker with FastAPI, SQLite, Docker and an MCP server
+- [HTB-Writeups](https://github.com/ProbeSec/HTB-Writeups): Hack The Box writeups
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/mauropurrinosvento/)
+I use Claude Code in some projects. Their READMEs explain what I built and what the agent did.
+
+### 🎓 Education
+- Higher Technician in Multi-platform App Development (DAM) + Cybersecurity Specialization
+- Cambridge C1 Advanced (English)
+- Currently preparing **CompTIA Security+**
+
+**Languages:** Galician and Spanish (native), English (C1)
+
+**Tools:** Wazuh · Cowrie · Docker · Linux · Python · SQL · Git
+
+📫 [LinkedIn](https://www.linkedin.com/in/mauropurrinosvento/)
